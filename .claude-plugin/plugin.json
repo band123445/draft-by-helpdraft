@@ -1,5 +1,6 @@
 {
   "name": "draft-by-helpdraft",
+  "displayName": "Draft by HelpDraft",
   "version": "1.0.0",
   "description": "Draft by HelpDraft: your business's AI assistant from HelpDraft in Claude. See how the business is doing, ask Draft questions, hand Draft tasks that a person approves in HelpDraft, and read your own visits, free windows or bookings.",
   "author": {
@@ -9,8 +10,11 @@
   },
   "homepage": "https://helpdraft.com",
   "repository": "https://github.com/band123445/draft-by-helpdraft",
+  "documentationUrl": "https://github.com/band123445/draft-by-helpdraft#readme",
+  "supportUrl": "mailto:hello@helpdraft.com",
   "license": "MIT",
   "privacyPolicyUrl": "https://helpdraft.com/privacy",
+  "termsOfServiceUrl": "https://helpdraft.com/terms",
   "keywords": [
     "helpdraft",
     "draft",
