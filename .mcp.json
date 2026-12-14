@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "draft": {
+      "type": "http",
+      "url": "https://platform.helpdraft.com/mcp"
+    }
+  }
+}
