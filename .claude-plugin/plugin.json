@@ -1,0 +1,14 @@
+{
+  "name": "draft-by-helpdraft",
+  "version": "1.0.0",
+  "description": "Draft by HelpDraft: your business's AI assistant from HelpDraft in Claude. See how the business is doing, ask Draft questions, hand Draft tasks that a person approves in HelpDraft, and read your own visits, free windows or bookings.",
+  "author": {
+    "name": "HelpDraft (Insight Frame P.S.A.)",
+    "email": "hello@helpdraft.com",
+    "url": "https://helpdraft.com"
+  },
+  "homepage": "https://helpdraft.com",
+  "repository": "https://github.com/band123445/draft-by-helpdraft",
+  "license": "MIT",
+  "keywords": ["helpdraft", "draft", "business", "bookings", "practice", "team", "assistant"]
+}
