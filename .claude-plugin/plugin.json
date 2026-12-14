@@ -10,5 +10,14 @@
   "homepage": "https://helpdraft.com",
   "repository": "https://github.com/band123445/draft-by-helpdraft",
   "license": "MIT",
-  "keywords": ["helpdraft", "draft", "business", "bookings", "practice", "team", "assistant"]
+  "privacyPolicyUrl": "https://helpdraft.com/privacy",
+  "keywords": [
+    "helpdraft",
+    "draft",
+    "business",
+    "bookings",
+    "practice",
+    "team",
+    "assistant"
+  ]
 }
