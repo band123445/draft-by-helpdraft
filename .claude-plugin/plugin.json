@@ -1,7 +1,7 @@
 {
   "name": "draft-by-helpdraft",
   "displayName": "Draft by HelpDraft",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Draft by HelpDraft: your business's AI assistant from HelpDraft in Claude. See how the business is doing, ask Draft questions, hand Draft tasks that a person approves in HelpDraft, and read your own visits, free windows or bookings.",
   "author": {
     "name": "HelpDraft (Insight Frame P.S.A.)",
